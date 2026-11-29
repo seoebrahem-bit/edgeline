@@ -44,7 +44,7 @@ body.locked header,body.locked #nav,body.locked #main{display:none}
 #ubar[hidden]{display:none}
 .hb{background:#115e59;color:#fff;border:0;border-radius:999px;padding:7px 14px;font:inherit;font-size:12.5px;cursor:pointer}
 #uname{font-weight:700;color:#115e59}
-</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script></head><body><header><div class="brand"><img id="logo" alt="حسابي" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48cmVjdCB3aWR0aD0iMTA4IiBoZWlnaHQ9IjEwOCIgcng9IjI2IiBmaWxsPSIjMGY3NjZlIi8+PHBhdGggZD0iTTI4IDgwVjU4TTQ2IDgwVjQ0TTY0IDgwVjUyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTYyIDMwTDc0IDQyTDkyIDIyIiBzdHJva2U9IiM5OWY2ZTQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+"><h1 id="brandName">حسابي <small id="cname" style="font-weight:400;opacity:.75;font-size:.7em"></small></h1></div><div id="ubar" hidden><span id="uname"></span><button id="bchpw" class="hb" type="button">تغيير كلمة المرور</button><button id="blogout" class="hb" type="button">خروج</button></div></header><nav id="nav"></nav><main id="main"></main><dialog id="dlg"></dialog><div id="toast"></div><div id="lock"><div class="lockcard"><img alt="حسابي" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48cmVjdCB3aWR0aD0iMTA4IiBoZWlnaHQ9IjEwOCIgcng9IjI2IiBmaWxsPSIjMGY3NjZlIi8+PHBhdGggZD0iTTI4IDgwVjU4TTQ2IDgwVjQ0TTY0IDgwVjUyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTYyIDMwTDc0IDQyTDkyIDIyIiBzdHJva2U9IiM5OWY2ZTQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+"><h2 id="lkTitle">تسجيل الدخول</h2><p id="lkSub" class="lk-sub"></p><form id="lkForm" autocomplete="off"></form><p id="lkErr" class="lk-err"></p><button type="button" id="lkForgot" class="lk-link" hidden></button><p id="lkNote" class="lk-note"></p></div></div><script>const Core = (() => {
+tfoot td{background:#ecf8f6;border-top:2px solid #0f766e;font-weight:700}</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script></head><body><header><div class="brand"><img id="logo" alt="حسابي" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48cmVjdCB3aWR0aD0iMTA4IiBoZWlnaHQ9IjEwOCIgcng9IjI2IiBmaWxsPSIjMGY3NjZlIi8+PHBhdGggZD0iTTI4IDgwVjU4TTQ2IDgwVjQ0TTY0IDgwVjUyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTYyIDMwTDc0IDQyTDkyIDIyIiBzdHJva2U9IiM5OWY2ZTQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+"><h1 id="brandName">حسابي <small id="cname" style="font-weight:400;opacity:.75;font-size:.7em"></small></h1></div><div id="ubar" hidden><span id="uname"></span><button id="bchpw" class="hb" type="button">تغيير كلمة المرور</button><button id="blogout" class="hb" type="button">خروج</button></div></header><nav id="nav"></nav><main id="main"></main><dialog id="dlg"></dialog><div id="toast"></div><div id="lock"><div class="lockcard"><img alt="حسابي" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDggMTA4Ij48cmVjdCB3aWR0aD0iMTA4IiBoZWlnaHQ9IjEwOCIgcng9IjI2IiBmaWxsPSIjMGY3NjZlIi8+PHBhdGggZD0iTTI4IDgwVjU4TTQ2IDgwVjQ0TTY0IDgwVjUyIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTYyIDMwTDc0IDQyTDkyIDIyIiBzdHJva2U9IiM5OWY2ZTQiIHN0cm9rZS13aWR0aD0iOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBmaWxsPSJub25lIi8+PC9zdmc+"><h2 id="lkTitle">تسجيل الدخول</h2><p id="lkSub" class="lk-sub"></p><form id="lkForm" autocomplete="off"></form><p id="lkErr" class="lk-err"></p><button type="button" id="lkForgot" class="lk-link" hidden></button><p id="lkNote" class="lk-note"></p></div></div><script>const Core = (() => {
   const toC = n => Math.round((Number(n) + Number.EPSILON) * 100); /* مبالغ بالقروش كأعداد صحيحة */
   const round = n => toC(n) / 100;
   const newState = () => ({ clients: [], suppliers: [], projects: [], invoices: [], payments: [], expenses: [], seq: 1, invSeq: 1, settings: { useProjects: false } });
@@ -145,7 +145,7 @@ body.locked header,body.locked #nav,body.locked #main{display:none}
     if (!d.settings || typeof d.settings !== 'object') d.settings = { useProjects: d.projects.length > 0 };
     d.seq = d.seq || 1000; d.invSeq = d.invSeq || d.invoices.length + 1; return d;
   }
-  return { newState, addClient, addSupplier, supplierSpent, addProject, addInvoice, addPayment, addExpense, remove, invoiceTotals, paidOf, balanceOf, statusOf, projectSummary, dashboard, clientBalance, validate, round };
+  return { sumC, newState, addClient, addSupplier, supplierSpent, addProject, addInvoice, addPayment, addExpense, remove, invoiceTotals, paidOf, balanceOf, statusOf, projectSummary, dashboard, clientBalance, validate, round };
 })();
 if (typeof module !== 'undefined') module.exports = Core;
 </script><script>const BRAND = { nameAr: 'حسابي', nameEn: 'Hesaby', cacheKey: 'hesaby-cache', lastKey: 'hesaby-last' };
@@ -186,13 +186,31 @@ function newPayment(invId) {
   form('تسجيل دفعة', `<label>الفاتورة<select name="invoiceId">${opts(open, invId, 'اختر الفاتورة')}</select></label>` + fld('التاريخ', 'date', 'date', today()) + fld('المبلغ', 'amount', 'number', '', 'min="0" step="any"') + `<label>طريقة الدفع<select name="method"><option>نقدي</option><option>تحويل بنكي</option><option>شيك</option><option>إنستاباي</option></select></label>`, fd => act(() => Core.addPayment(S, fd)));
 }
 function newInvoice() {
-  form('فاتورة جديدة', `<label>العميل<select name="clientId" id="ic">${clientOpts()}</select></label>` + (S.settings.useProjects ? `<label>المشروع<select name="projectId" id="ip">${projOpts()}</select></label>` : '') + fld('تاريخ الفاتورة', 'date', 'date', today()) + fld('تاريخ الاستحقاق', 'due', 'date', '') + fld('الخصم (مبلغ)', 'discount', 'number', '0', 'min="0" step="any" id="idis"') + fld('الضريبة %', 'taxRate', 'number', '0', 'min="0" max="100" step="any" id="itax"') +
-    `<div id="items"></div><button type="button" id="addrow">+ بند</button>` + fld('ملاحظات', 'notes') + `<p id="itot" style="font-weight:700"></p>`, (fd, f) => {
+  form('فاتورة جديدة', `<label>العميل<select name="clientId" id="ic">${clientOpts()}</select></label>` + (S.settings.useProjects ? `<label>المشروع<select name="projectId" id="ip">${projOpts()}</select></label>` : '') + fld('تاريخ الفاتورة', 'date', 'date', today()) + fld('تاريخ الاستحقاق', 'due', 'date', '') +
+    `<div id="items"></div><button type="button" id="addrow">+ بند جديد</button>` + fld('الخصم (مبلغ)', 'discount', 'number', '0', 'min="0" step="any" id="idis"') + fld('الضريبة %', 'taxRate', 'number', '0', 'min="0" max="100" step="any" id="itax"') + fld('ملاحظات', 'notes') +
+    `<div id="itot" style="background:#ecf8f6;border-radius:14px;padding:10px 12px;line-height:2"></div>`, (fd, f) => {
     const items = [...f.querySelectorAll('.item')].map(r => ({ desc: r.querySelector('[data-k=desc]').value, unit: r.querySelector('[data-k=unit]').value, qty: r.querySelector('[data-k=qty]').value, price: r.querySelector('[data-k=price]').value }));
     return act(() => Core.addInvoice(S, { ...fd, items }));
   });
-  const calc = () => { try { const items = [...document.querySelectorAll('#f .item')].map(r => ({ qty: r.querySelector('[data-k=qty]').value || 0, price: r.querySelector('[data-k=price]').value || 0 })); const t = Core.invoiceTotals({ items, discount: $('#idis').value, taxRate: $('#itax').value }); $('#itot').textContent = 'المجموع ' + money(t.sub) + ' | الضريبة ' + money(t.tax) + ' | الإجمالي ' + money(t.total); } catch (e) {} };
-  const add = () => { const r = document.createElement('div'); r.className = 'item'; r.innerHTML = '<input data-k="desc" placeholder="الوصف"><input data-k="unit" placeholder="الوحدة (قطعة، ساعة...)"><input data-k="qty" type="number" value="1" min="0" step="any"><input data-k="price" type="number" placeholder="السعر" min="0" step="any">'; r.oninput = calc; $('#items').appendChild(r); calc(); };
+  const calc = () => {
+    try {
+      const items = [...document.querySelectorAll('#f .item')].map(r => {
+        const qty = r.querySelector('[data-k=qty]').value || 0, price = r.querySelector('[data-k=price]').value || 0;
+        r.querySelector('[data-k=lt]').textContent = money(Core.round(Number(qty) * Number(price)));
+        return { qty, price };
+      });
+      const t = Core.invoiceTotals({ items, discount: $('#idis').value, taxRate: $('#itax').value });
+      $('#itot').innerHTML = `المجموع: <b>${money(t.sub)}</b><br>الخصم: <b>${money(t.discount)}</b><br>الصافي بعد الخصم: <b>${money(t.net)}</b><br>الضريبة (${Number($('#itax').value) || 0}%): <b>${money(t.tax)}</b><br>الإجمالي: <b style="font-size:17px">${money(t.total)}</b>`;
+    } catch (e) {}
+  };
+  const add = () => {
+    const r = document.createElement('div'); r.className = 'item';
+    r.innerHTML = '<input data-k="desc" placeholder="الوصف"><input data-k="unit" placeholder="الوحدة"><input data-k="qty" type="number" value="1" min="0" step="any" placeholder="الكمية"><input data-k="price" type="number" placeholder="السعر" min="0" step="any"><div class="lt" style="grid-column:1/-1;display:flex;justify-content:space-between;align-items:center"><span>إجمالي البند: <b data-k="lt">0.00 ج.م</b></span><button type="button" class="sm danger" data-k="rm">حذف البند</button></div>';
+    r.oninput = calc;
+    r.querySelector('[data-k=rm]').onclick = () => { if (document.querySelectorAll('#f .item').length > 1) { r.remove(); calc(); } };
+    r.querySelector('[data-k=price]').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); add(); r.nextSibling.querySelector('[data-k=desc]').focus(); } };
+    $('#items').appendChild(r); calc();
+  };
   add(); $('#addrow').onclick = add; $('#idis').oninput = calc; $('#itax').oninput = calc;
   if ($('#ip')) $('#ic').onchange = () => { $('#ip').innerHTML = projOpts('', $('#ic').value); };
 }
@@ -202,7 +220,26 @@ function printInvoice(id) {
   const w = window.open('', '_blank'); if (!w) return toast('اسمح بالنوافذ المنبثقة للطباعة', true);
   w.document.write(`<html dir="rtl" lang="ar"><head><meta charset="utf-8"><title>${esc(i.number)}</title></head><body style="font-family:Tahoma,Arial;padding:30px"><h1>${CO.logo_data ? `<img src="${CO.logo_data}" style="height:60px;vertical-align:middle;margin-inline-end:10px">` : ''}${esc(CO.name || '')}</h1><p>${CO.tax_no ? 'الرقم الضريبي: ' + esc(CO.tax_no) : ''}${CO.phone ? ' | ' + esc(CO.phone) : ''}${CO.address ? '<br>' + esc(CO.address) : ''}</p><h2>فاتورة ${esc(i.number)}</h2><p>العميل: ${esc(c.name)}${c.taxNo ? ' (ض: ' + esc(c.taxNo) + ')' : ''}${c.address ? '<br>' + esc(c.address) : ''}${i.projectId ? '<br>المشروع: ' + esc(pname(i.projectId)) : ''}<br>التاريخ: ${esc(i.date)} | الاستحقاق: ${esc(i.due || '-')}</p><table border="1" cellpadding="8" style="border-collapse:collapse;width:100%"><tr><th>البند</th><th>الوحدة</th><th>الكمية</th><th>السعر</th><th>الإجمالي</th></tr>${i.items.map(x => `<tr><td>${esc(x.desc)}</td><td>${esc(x.unit || '')}</td><td>${x.qty}</td><td>${money(x.price)}</td><td>${money(Math.round(x.qty * x.price * 100) / 100)}</td></tr>`).join('')}</table><p>المجموع: ${money(t.sub)}${t.discount ? '<br>الخصم: ' + money(t.discount) + '<br>الصافي بعد الخصم: ' + money(t.net) : ''}<br>الضريبة (${i.taxRate}%): ${money(t.tax)}<br><b>الإجمالي: ${money(t.total)}</b><br>المدفوع: ${money(Core.paidOf(S, i.id))}<br><b>المتبقي: ${money(Core.balanceOf(S, i))}</b></p>${i.notes ? '<p>ملاحظات: ' + esc(i.notes) + '</p>' : ''}<script>print()<\/script></body></html>`); w.document.close();
 }
-const table = (heads, rows) => rows.length ? `<div class="tw"><table><thead><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '<p class="empty">لا توجد بيانات بعد</p>';
+const cellText = h => String(h == null ? '' : h).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
+const moneyRe = /^-?[\d,]+\.\d{2} ج\.م$/;
+const parseMoney = t => Math.round(parseFloat(t.replace(/[^\d.\-]/g, '')) * 100);
+const table = (heads, rows) => {
+  window.__lastTable = { heads, rows };
+  if (!rows.length) return '<p class="empty">لا توجد بيانات بعد</p>';
+  const texts = rows.map(r => r.map(cellText));
+  const sums = heads.map((h, ci) => texts.every(r => moneyRe.test(r[ci] || '')) ? texts.reduce((a, r) => a + parseMoney(r[ci]), 0) / 100 : null);
+  const foot = sums.some(v => v !== null) && rows.length > 0 ? `<tfoot><tr>${sums.map((v, ci) => `<td><b>${v !== null ? money(v) : (ci === 0 ? 'الإجمالي (' + rows.length + ')' : '')}</b></td>`).join('')}</tr></tfoot>` : '';
+  return `<div class="tw"><table><thead><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>${foot}</table></div>`;
+};
+function exportTab() {
+  const t = window.__lastTable; if (!t || !t.rows.length) return toast('مفيش بيانات للتصدير', true);
+  const keep = t.heads.map((h, i) => h !== '' ? i : -1).filter(i => i >= 0);
+  const q = v => { let x = cellText(v); if (/^[=+\-@]/.test(x) && !moneyRe.test(x)) x = "'" + x; return '"' + x.replace(/"/g, '""') + '"'; };
+  const num = v => { const x = cellText(v); return moneyRe.test(x) ? (parseMoney(x) / 100).toFixed(2) : q(v); };
+  const lines = [keep.map(i => q(t.heads[i])).join(',')].concat(t.rows.map(r => keep.map(i => num(r[i])).join(',')));
+  const blob = new Blob(['\ufeff' + lines.join('\r\n')], { type: 'text/csv;charset=utf-8' });
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = BRAND.nameEn.toLowerCase() + '-' + tab + '-' + today() + '.csv'; a.click();
+}
 const delBtn = (k, id) => `<button class="sm danger" onclick="del('${k}','${id}')">حذف</button>`;
 const badge = s => `<span class="b ${{ 'مدفوعة': 'ok', 'متأخرة': 'late', 'مدفوعة جزئيًا': 'part' }[s] || ''}">${s}</span>`;
 const views = {
@@ -219,7 +256,7 @@ const views = {
 };
 function exportData() { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], { type: 'application/json' })); a.download = BRAND.nameEn.toLowerCase() + '-backup-' + today() + '.json'; a.click(); }
 function importData(inp) { const f = inp.files[0]; if (!f) return; f.text().then(t => { S = Core.validate(JSON.parse(t)); save(); render(); toast('تم الاسترجاع'); }).catch(e => toast(e.message, true)); }
-function render() { if (tab === 'projects' && !S.settings.useProjects) tab = 'dash'; $('#nav').innerHTML = Object.entries(tabs).filter(([k]) => k !== 'projects' || S.settings.useProjects).map(([k, v]) => `<button class="${k === tab ? 'on' : ''}" onclick="tab='${k}';render()">${v}</button>`).join(''); $('#main').innerHTML = views[tab](); }
+function render() { if (tab === 'projects' && !S.settings.useProjects) tab = 'dash'; $('#nav').innerHTML = Object.entries(tabs).filter(([k]) => k !== 'projects' || S.settings.useProjects).map(([k, v]) => `<button class="${k === tab ? 'on' : ''}" onclick="tab='${k}';render()">${v}</button>`).join(''); $('#main').innerHTML = views[tab](); if (['clients','suppliers','projects','invoices','payments','expenses'].includes(tab) && window.__lastTable && window.__lastTable.rows.length) $('#main').insertAdjacentHTML('afterbegin', '<button class="hb" style="margin:0 0 10px" onclick="exportTab()">تصدير إلى Excel</button> '); }
 window.__appRender = render;
 </script>
 <script>/* ===== حسابات الشركات (Supabase) ===== */
